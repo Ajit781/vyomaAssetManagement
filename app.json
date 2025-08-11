@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "Asset Management App",
+    "slug": "asset-management-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.jpeg",
+      "resizeMode": "contain"
+      
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to capture photos of assets and work orders.",
+        "NSLocationWhenInUseUsageDescription": "This app uses your location to tag photos and show your position on the map."
+      },
+      "bundleIdentifier": "com.tanayganguly.assetmanagementapp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#2563EB"
+      },
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "android.permission.CAMERA",
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "android.permission.CAMERA",
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "android.permission.CAMERA",
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "android.permission.CAMERA"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyCQqA3_8XJ9RkzPEtj2tzGQLD4y4vjoRWw"
+        },
+        "package": "com.tanayganguly.assetmanagementapp"
+      },
+      "newArchEnabled": true,
+      "web": {
+        "favicon": "./assets/icon.png"
+      },
+      "plugins": [
+        "expo-secure-store",
+        "expo-barcode-scanner",
+        "expo-secure-store",
+        "expo-barcode-scanner"
+      ],
+      "extra": {
+        "eas": {
+          "projectId": "019ffb27-8ea0-4e77-ae4a-08ad1754666e"
+        }
+      },
+      "package": "com.tanayganguly.assetmanagementapp"
+    }
+  }
+}
